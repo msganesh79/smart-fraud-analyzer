@@ -1,0 +1,102 @@
+/* Custom CSS for Smart Financial Fraud Analyzer */
+
+/* Main background and text */
+.stApp {
+    background-color: #0E1117;
+    color: #FAFAFA;
+    font-family: 'Inter', 'Roboto', sans-serif;
+}
+
+/* Metric Cards */
+div[data-testid="metric-container"] {
+    background-color: #1E2129;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    border: 1px solid #2D323C;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+div[data-testid="metric-container"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+    border-color: #4285F4;
+}
+
+/* Value text in metrics */
+div[data-testid="stMetricValue"] {
+    font-size: 28px !important;
+    font-weight: 700 !important;
+}
+
+/* Header typography */
+h1, h2, h3 {
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+h1 {
+    background: -webkit-linear-gradient(45deg, #4285F4, #00D26A);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    padding-bottom: 10px;
+}
+
+/* Dataframe styling */
+div[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #161A22;
+    border-right: 1px solid #2D323C;
+}
+
+[data-testid="stSidebar"] .stButton > button {
+    width: 100%;
+    background-color: #4285F4;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+[data-testid="stSidebar"] .stButton > button:hover {
+    background-color: #3367D6;
+}
+
+/* Custom Risk Badges */
+.risk-normal {
+    background-color: rgba(0, 210, 106, 0.1);
+    color: #00D26A;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    border: 1px solid rgba(0, 210, 106, 0.2);
+}
+
+.risk-suspicious {
+    background-color: rgba(255, 193, 7, 0.1);
+    color: #FFC107;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    border: 1px solid rgba(255, 193, 7, 0.2);
+}
+
+.risk-high {
+    background-color: rgba(249, 47, 96, 0.1);
+    color: #F92F60;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    border: 1px solid rgba(249, 47, 96, 0.2);
+}
+
+/* Divider */
+hr {
+    border-color: #2D323C;
+}
